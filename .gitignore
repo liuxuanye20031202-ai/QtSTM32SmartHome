@@ -1,0 +1,50 @@
+# Qt/qmake build output
+build*/
+debug/
+release/
+Debug/
+Release/
+Makefile
+Makefile.*
+.qmake.stash
+object_script.*
+
+# Generated Qt files
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# Compiled binaries and intermediates
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.Debug
+*.Release
+
+# Local runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE/editor local state
+*.pro.user
+*.pro.user.*
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS noise
+Thumbs.db
+.DS_Store
